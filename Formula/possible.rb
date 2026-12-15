@@ -2,28 +2,28 @@
 class Possible < Formula
   desc "Discover, author, and capture source-owned AI Outcomes"
   homepage "https://possible.sh"
-  version "0.6.2"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fraylabs/possible/releases/download/v0.6.2/possible-v0.6.2-darwin-arm64.tar.gz"
-      sha256 "23b89988f167715c6c26a4862e8dc20389eb2f4a440b94c8ad2c536bf63286c1"
+      url "https://github.com/fraylabs/possible/releases/download/v0.7.0/possible-v0.7.0-darwin-arm64.tar.gz"
+      sha256 "237d2718f4f61ab1a1bf20e755de92e78557c55c3b5ac6ebdbb680140b000ab8"
     end
     on_intel do
-      url "https://github.com/fraylabs/possible/releases/download/v0.6.2/possible-v0.6.2-darwin-x64.tar.gz"
-      sha256 "397e0b426ccb96b84c1d35d1b403afed88a9c8dea1197d129fe126cb47aac6cd"
+      url "https://github.com/fraylabs/possible/releases/download/v0.7.0/possible-v0.7.0-darwin-x64.tar.gz"
+      sha256 "5960a471a8d4ea483b1576daf8eda95591a7efbd0c4dec9d4290bfe4aa895d26"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fraylabs/possible/releases/download/v0.6.2/possible-v0.6.2-linux-arm64.tar.gz"
-      sha256 "101f21f61d2b399d69917568d955664d42febaaa6daa2697ff698ca7e85360a9"
+      url "https://github.com/fraylabs/possible/releases/download/v0.7.0/possible-v0.7.0-linux-arm64.tar.gz"
+      sha256 "fdb1287d3a72512d8ce5d40107b459671cabb9cd85fc6c95365fc9a47010a0a3"
     end
     on_intel do
-      url "https://github.com/fraylabs/possible/releases/download/v0.6.2/possible-v0.6.2-linux-x64.tar.gz"
-      sha256 "c35eda045966899ad51859f2c8cd97f5c19ce82e3cdf0e65d51f0d90c57cb3ce"
+      url "https://github.com/fraylabs/possible/releases/download/v0.7.0/possible-v0.7.0-linux-x64.tar.gz"
+      sha256 "6582baed47fd7ff3273e4ae7215ba6e76d5165e5097ec091c19d9dda91683554"
     end
   end
 
